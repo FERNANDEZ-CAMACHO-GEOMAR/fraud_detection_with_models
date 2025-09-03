@@ -157,3 +157,23 @@ La API RESTful proporciona los siguientes endpoints:
 ---
 
 _Este README fue generado y actualizado para reflejar el estado actual del proyecto._
+
+## Vistas del Sistema
+
+### Inicio
+![Inicio](inicio.jpg)
+
+### Carga de Archivo Excel
+![Carga de Archivo Excel](cargaexcel.jpg)
+
+### Previsualizacion
+![Previsualizacion](previsualizacion.jpg)
+
+### Analisis
+![Analisis](analisis.jpg)
+
+### Reporte
+![Reporte](reporte.jpg)
+
+### Foro
+![Foro](foro_enviocorreo.jpg)
